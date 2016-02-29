@@ -2,14 +2,14 @@ Welcome to the fp-scala wiki!
 This will be a collection of links related to FP in Scala.
 
 ##Libraries
-* [Scalding](https://github.com/twitter/scalding) - functional MapReduce.
-  * [Algebird](https://github.com/twitter/algebird) - abstract algebra for Scala.
-  * [Summingbird](https://github.com/twitter/summingbird) - streaming MapReduce with Scala/Scalding.
-* [Scalaz](https://github.com/scalaz/scalaz) - functional data structures and type class instances.
+* [Scalding](https://github.com/twitter/scalding) - functional MapReduce
+  * [Algebird](https://github.com/twitter/algebird) - abstract algebra for Scala
+  * [Summingbird](https://github.com/twitter/summingbird) - streaming MapReduce with Scala/Scalding
+* [Scalaz](https://github.com/scalaz/scalaz) - functional data structures and type class instances
 * [Spire](https://github.com/non/spire) - functional numerical library
-* [Simulacrum](https://github.com/mpilquist/simulacrum) - eliminate boilerplate in writing typeclasses.
+* [Simulacrum](https://github.com/mpilquist/simulacrum) - eliminate boilerplate in writing typeclasses
 * [Shapeless](https://github.com/milessabin/shapeless) - generic programming for Scala
-* [Doobie](https://github.com/tpolecat/doobie) - purely functional JDBC. 
+* [Doobie](https://github.com/tpolecat/doobie) - purely functional JDBC
 
 ##Free Monads and The Interpreter Pattern
 * [Free Monads are Simple](http://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html) by Noel Welsh
