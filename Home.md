@@ -1,5 +1,5 @@
 Welcome to the fp-scala wiki!
-This will be a collection of links related to FP in Scala.
+This is a collection of links to things about FP in Scala that is in no way comprehensive.
 
 ##Libraries
 * [Scalding](https://github.com/twitter/scalding) - functional MapReduce
