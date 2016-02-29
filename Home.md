@@ -19,6 +19,7 @@ This will be a collection of links related to FP in Scala.
 ##Abstract Algebra and Programming
 * [Add ALL The Things: Abstract Algebra Meets Analytics](http://www.infoq.com/presentations/abstract-algebra-analytics) by Avi Bryant
 * [Life After Monoids](https://www.youtube.com/watch?v=xO9AoZNSOH4) by Tom Switzer
+  * great example of sufficient statistics: compute all the stats you want in a single pass.
 
 ##Miscellaneous FP
 * [Caml Trading](https://www.youtube.com/watch?v=hKcOkWzj0_s) by Yaron Minsky, CTO of Jane Street.
