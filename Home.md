@@ -1,6 +1,16 @@
 Welcome to the fp-scala wiki!
 This will be a collection of links related to FP in Scala.
 
+##Libraries
+* Scalding - functional mapreduce.
+  * Algebird
+  * Summingbird
+* Scalaz - functional data structures and type class instances.
+* Spires - functional numerical library
+* Simulacrum - eliminate boilerplate in writing typeclasses.
+* Shapeless - generic programming for Scala
+* Doobie - purely functional JDBC. 
+
 ##Free Monads and The Interpreter Pattern
 * [Free Monads are Simple](http://underscore.io/blog/posts/2015/04/14/free-monads-are-simple.html) by Noel Welsh
 * [Drinking the Free Kool-aid](https://www.youtube.com/watch?v=T4956GI-6Lw) by David Hoyt
