@@ -11,7 +11,8 @@ This will be a collection of links related to FP in Scala.
 
 ##Miscellaneous FP
 * [Caml Trading](https://www.youtube.com/watch?v=hKcOkWzj0_s) by Yaron Minsky, CTO of Jane Street.
+  
   TL;DR
-  * Correctness: will go broke very fast if code is wrong
-  * Agility: requirements change and new opportunities arise, must be easy to modify/extend functionality
-  * Performance: code must be fast because developer time is the most valuable commodity, can't just throw more hardware at the data because that costs developer time. 
+  * _Correctness_: will go broke very fast if code is wrong
+  * _Agility_: requirements change and new opportunities arise, must be easy to modify/extend functionality
+  * _Performance_: code must be fast because developer time is the most valuable commodity, can't just throw more hardware at the data because that costs developer time. 
