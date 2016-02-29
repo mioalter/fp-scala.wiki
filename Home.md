@@ -12,6 +12,6 @@ This will be a collection of links related to FP in Scala.
 ##Miscellaneous FP
 * [Caml Trading](https://www.youtube.com/watch?v=hKcOkWzj0_s) by Yaron Minsky.
   TL;DR
-** Correctness
-** Agility
-** Performance
+  * Correctness
+  * Agility
+  * Performance
