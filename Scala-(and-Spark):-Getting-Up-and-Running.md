@@ -32,6 +32,22 @@ I wouldn't sit down and try to work through it front to back.
 The other books are also worth looking in, maybe, but I haven't worked through any of them from beginning to end.
 
 ###Useful Scala Libraries
-[nscala-time](https://github.com/nscala-time/nscala-time) for dates, times, and functions on them
-[MoultingYAML](https://github.com/jcazevedo/moultingyaml), a YAML library
-[Spark](https://spark.apache.org/docs/latest/index.html) and [MLLib](https://spark.apache.org/mllib/), obviously
+* [nscala-time](https://github.com/nscala-time/nscala-time) for dates, times, and functions on them
+* [MoultingYAML](https://github.com/jcazevedo/moultingyaml), a YAML library
+* [Spark](https://spark.apache.org/docs/latest/index.html) and [MLLib](https://spark.apache.org/mllib/), obviously
+
+###Cool things
+* Best Practices for Running PySpark (video)
+* Add ALL The Things: Abstract Algebra Meets Analytics (video)
+* A Scalable Particle Filter in Scala - cool example of using FP to do ML, write a single algorithm that can run in serial and in parallel.
+* Why 3x5 is and isn't 5x3?
+* Learn You A Haskell for Great Good is a great introduction to Haskell and a lot of ideas in Scala are inspired by Haskell.
+* Underscore has a great blog
+* Introduction to Sealed Traits
+* The Interpreter Pattern, Revisited (video)
+* Functional Programming is Terrible (video). First half is a little technical, second half is a great explanation of what FP is about: modularity, compositionality, happiness.
+* Academese to English: Scala's Type System, Dependent Types and What It Means To You (video)
+* Don't Fear the Monad (video)
+* Life After Monoids (video)
+* OO and FP
+* Kalman Folding (i.e. Kalman Filtering as a Functional Fold) - "Functional form makes it easy to test and deploy exactly the same code because it minimizes the coupling between code and environment."
