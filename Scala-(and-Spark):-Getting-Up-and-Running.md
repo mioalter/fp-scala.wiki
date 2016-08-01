@@ -6,3 +6,25 @@ I do way better trying to do things and then looking stuff up when I get confuse
 
 ###Setting Up a Project
 See the [Scala Project Template](https://github.com/mioalter/fp-scala/tree/master/ScalaTemplate). It shows you how to set up a basic Scala project, how to use SBT, and how to write and run tests.
+
+###Scala references on the internet
+
+* [Exercism](http://exercism.io/) gives you exercises to work through with automatic tests to check your result.
+It's great because it shows you the test suite, so it's a good introduction to writing code and tests together.
+We could work through these as a team. I'm happy to have Scala Office Hours.
+
+* [Great video](https://www.youtube.com/watch?v=NW5h8d_ZyOs) by Odersky about Spark and Scala.
+
+* [Twitter's Scala School](https://twitter.github.io/scala_school/) starts with the basics, covers a ton, and there's a follow-up [Effective Scala](https://twitter.github.io/effectivescala/)
+
+* [Coursera's FP in Scala track](https://www.coursera.org/specializations/scala). The exercises for these courses are good.
+
+* Databrick's Scala style guide
+
+* Intro to FP Design Patterns, fantastic intro, slides and video.
+
+* My Tutorial: Intro to Syntax and FP in Scala
+
+* My Tutorial Part Deux: Generic Programming in Scala
+
+* The Neophyte's Guide to Scala (blog series)
