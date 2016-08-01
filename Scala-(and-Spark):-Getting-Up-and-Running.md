@@ -12,17 +12,11 @@ See the [Scala Project Template](https://github.com/mioalter/fp-scala/tree/maste
 * [Exercism](http://exercism.io/) gives you exercises to work through with automatic tests to check your result.
 It's great because it shows you the test suite, so it's a good introduction to writing code and tests together.
 We could work through these as a team. I'm happy to have Scala Office Hours.
-
 * [Great video](https://www.youtube.com/watch?v=NW5h8d_ZyOs) by Odersky about Spark and Scala.
-
 * [Twitter's Scala School](https://twitter.github.io/scala_school/) starts with the basics, covers a ton, and there's a follow-up [Effective Scala](https://twitter.github.io/effectivescala/)
-
 * [Coursera's FP in Scala track](https://www.coursera.org/specializations/scala). The exercises for these courses are good.
-
 * [Databrick's Scala style guide](https://github.com/databricks/scala-style-guide/blob/master/README.md)
-
 * [Intro to FP Design Patterns](https://fsharpforfunandprofit.com/fppatterns/), _fantastic_ intro, slides and video.
-
 * [The Neophyte's Guide to Scala (blog series)](http://danielwestheide.com/scala/neophytes.html)
 
 ###Scala books
