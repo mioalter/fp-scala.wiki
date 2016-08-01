@@ -19,9 +19,9 @@ We could work through these as a team. I'm happy to have Scala Office Hours.
 
 * [Coursera's FP in Scala track](https://www.coursera.org/specializations/scala). The exercises for these courses are good.
 
-* Databrick's Scala style guide
+* [Databrick's Scala style guide](https://github.com/databricks/scala-style-guide/blob/master/README.md)
 
-* Intro to FP Design Patterns, fantastic intro, slides and video.
+* [Intro to FP Design Patterns](https://fsharpforfunandprofit.com/fppatterns/), _fantastic_ intro, slides and video.
 
 * My Tutorial: Intro to Syntax and FP in Scala
 
