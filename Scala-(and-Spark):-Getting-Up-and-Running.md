@@ -36,3 +36,8 @@ The introductory sections are good, but it is not an intro book, so maybe read t
 
 I wouldn't sit down and try to work through it front to back.
 The other books are also worth looking in, maybe, but I haven't worked through any of them from beginning to end.
+
+###Useful Scala Libraries
+[nscala-time](https://github.com/nscala-time/nscala-time) for dates, times, and functions on them
+[MoultingYAML](https://github.com/jcazevedo/moultingyaml), a YAML library
+[Spark](https://spark.apache.org/docs/latest/index.html) and [MLLib](https://spark.apache.org/mllib/), obviously
