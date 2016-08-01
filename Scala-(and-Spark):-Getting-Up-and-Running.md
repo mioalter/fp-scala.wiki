@@ -37,17 +37,17 @@ The other books are also worth looking in, maybe, but I haven't worked through a
 * [Spark](https://spark.apache.org/docs/latest/index.html) and [MLLib](https://spark.apache.org/mllib/), obviously
 
 ###Cool things
-* Best Practices for Running PySpark (video)
-* Add ALL The Things: Abstract Algebra Meets Analytics (video)
-* A Scalable Particle Filter in Scala - cool example of using FP to do ML, write a single algorithm that can run in serial and in parallel.
-* Why 3x5 is and isn't 5x3?
-* Learn You A Haskell for Great Good is a great introduction to Haskell and a lot of ideas in Scala are inspired by Haskell.
-* Underscore has a great blog
-* Introduction to Sealed Traits
-* The Interpreter Pattern, Revisited (video)
-* Functional Programming is Terrible (video). First half is a little technical, second half is a great explanation of what FP is about: modularity, compositionality, happiness.
-* Academese to English: Scala's Type System, Dependent Types and What It Means To You (video)
-* Don't Fear the Monad (video)
-* Life After Monoids (video)
-* OO and FP
-* Kalman Folding (i.e. Kalman Filtering as a Functional Fold) - "Functional form makes it easy to test and deploy exactly the same code because it minimizes the coupling between code and environment."
+* [Best Practices for Running PySpark](https://www.youtube.com/watch?list=PL-x35fyliRwhyhPYtiR5M0zW9bGVCVM--&v=cpEOV0GhiHU&index=4&app=desktop) (video)
+* [Add ALL The Things: Abstract Algebra Meets Analytics](https://www.infoq.com/presentations/abstract-algebra-analytics) (video)
+* [A Scalable Particle Filter in Scala](https://darrenjw.wordpress.com/2016/07/22/a-scalable-particle-filter-in-scala/) - cool example of using FP to do ML, write a single algorithm that can run in serial and in parallel.
+* [Why 3x5 is and isn't 5x3](http://underscore.io/blog/posts/2015/11/17/why-3x5-is-and-isnt-5x3.html)?
+* [Learn You A Haskell for Great Good](http://learnyouahaskell.com) is a great introduction to Haskell and a lot of ideas in Scala are inspired by Haskell.
+* [Underscore](http://underscore.io/blog/) has a great blog
+* [Introduction to Sealed Traits](http://underscore.io/blog/posts/2015/06/02/everything-about-sealed.html)
+* [The Interpreter Pattern, Revisited](https://www.youtube.com/watch?v=hmX2s3pe_qk) (video)
+* [Functional Programming is Terrible](https://www.youtube.com/watch?v=hzf3hTUKk8U&feature=em-subs_digest-vrecs) (video). First half is a little technical, second half is a great explanation of what FP is about: modularity, compositionality, happiness.
+* [Academese to English: Scala's Type System, Dependent Types and What It Means To You](https://www.youtube.com/watch?v=ptCvn4-lyXM) (video)
+* [Don't Fear the Monad](https://www.youtube.com/watch?v=ZhuHCtR3xq8) (video)
+* [Life After Monoids](https://www.youtube.com/watch?v=xO9AoZNSOH4) (video)
+* [OO and FP](https://medium.com/@cscalfani/goodbye-object-oriented-programming-a59cda4c0e53#.1xdq8swyn)
+* [Kalman Folding](http://vixra.org/abs/1606.0328) (i.e. Kalman Filtering as a Functional Fold) - "Functional form makes it easy to test and deploy exactly the same code because it minimizes the coupling between code and environment."
