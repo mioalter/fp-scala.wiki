@@ -23,8 +23,4 @@ We could work through these as a team. I'm happy to have Scala Office Hours.
 
 * [Intro to FP Design Patterns](https://fsharpforfunandprofit.com/fppatterns/), _fantastic_ intro, slides and video.
 
-* My Tutorial: Intro to Syntax and FP in Scala
-
-* My Tutorial Part Deux: Generic Programming in Scala
-
-* The Neophyte's Guide to Scala (blog series)
+* [The Neophyte's Guide to Scala (blog series)](http://danielwestheide.com/scala/neophytes.html)
