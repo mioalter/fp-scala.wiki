@@ -24,3 +24,15 @@ We could work through these as a team. I'm happy to have Scala Office Hours.
 * [Intro to FP Design Patterns](https://fsharpforfunandprofit.com/fppatterns/), _fantastic_ intro, slides and video.
 
 * [The Neophyte's Guide to Scala (blog series)](http://danielwestheide.com/scala/neophytes.html)
+
+###Scala books
+Few of these are amazing intro books.
+* Programming Scala by Wampler and Payne is a good reference book that doesn't assume you know any Scala.
+* Learning Spark is a very good and beginner-friendly intro to Spark.
+* Functional Programming in Scala is a very cool book about FP that happens to use Scala. 
+The introductory sections are good, but it is not an intro book, so maybe read the very beginning and save the rest for later.
+* Scala By Example by Odersky is a nice, beginner-friendly book.
+* Scala Cookbook is a good reference book, you can look up how to do specific things in it and it will probably have an example. 
+
+I wouldn't sit down and try to work through it front to back.
+The other books are also worth looking in, maybe, but I haven't worked through any of them from beginning to end.
